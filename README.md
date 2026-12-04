@@ -58,3 +58,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\build-data.ps1
 ## Despliegue
 
 El proyecto está preparado para despliegue estático en Vercel. `robots.txt` y `sitemap.xml` apuntan a la URL pública del visualizador.
+
+## Contexto sectorial SUBTEL — septiembre 2026
+
+[Estadísticas administrativas actualizadas en Chile Digital Inclusion](https://github.com/selguetagodoy/Chile-Digital-Inclusion/blob/main/data/subtel_sector_2026/sector_snapshot_2026q3.csv). Se mantienen separados del mapa y del índice del Atlas, basados en el corte original de la investigación.
